@@ -1,25 +1,26 @@
 [简体中文](README.zh-CN.md)　·　[English](README.md)　·　[Русский](README.ru.md)
 
-# L-Plan & B-Plan
+# L-Plan · B-Plan · G-Plan
 
-用 **L-Plan** 决定一项功能应该如何运行。用 **B-Plan** 规划实现目标的步骤，并确定如何验证结果。
+用 **L-Plan** 决定一项功能应该如何运行。用 **B-Plan** 规划实现目标的步骤，并确定如何验证结果。 用 **G-Plan** 明确智能体的操作范围和验收标准。
 
 ## 将以下内容复制到智能体的对话框中
 
 ```text
-请从 https://github.com/AlexiAxAxA/planning-skills 安装两个技能。
-使用默认分支中的 skills/l-plan 和 skills/b-plan 文件夹。
-请使用你支持的技能安装工具或当前用户的技能目录。覆盖已有版本前请先征求我的同意。
-安装后请检查两个技能是否安装成功，并说明是否需要重新加载。
-然后用简体中文介绍各自的适用场景，各给出一个可以直接使用的提示词，
-并演示如何用 1B、+ 和 2? 回复。如果无法安装，请说明原因并给出手动安装步骤。
+请从 https://github.com/AlexiAxAxA/planning-skills 安装下列技能。
+默认分支中的文件夹为 skills/l-plan、skills/b-plan、skills/g-plan。
+使用你支持的技能安装工具或当前用户的技能目录。覆盖已有版本前请先征求我的同意。
+逐一检查安装结果，并说明是否需要重新加载。
+用简体中文介绍每个已安装技能的适用场景，各给出一个提示词。
+对于 L-Plan 或 B-Plan，演示如何用 1B、+ 和 2? 回复。对于 G-Plan，展示执行约定和停止条件。
+如果无法安装，请说明原因并给出手动安装步骤。
 ```
 
 如果只想安装一个技能，请在提示词中只保留对应的文件夹。智能体需要能够访问 GitHub，并拥有安装技能的权限。
 
 [![L-Plan & B-Plan](assets/preview.gif)](https://github.com/AlexiAxAxA/planning-skills/raw/refs/heads/main/assets/planning-skills.mp4)
 
-[▶ 观看英文演示 · MP4 · 30 s](assets/planning-skills.mp4?raw=true)　·　[PNG](assets/cover.png)　·　[MIT](LICENSE)
+[▶ L-Plan & B-Plan · 观看英文演示 · MP4 · 30 s](assets/planning-skills.mp4?raw=true)　·　[PNG](assets/cover.png)　·　[MIT](LICENSE)
 
 ## [L-Plan](skills/l-plan/SKILL.md)
 
@@ -37,7 +38,13 @@
 
 ![B-Plan](assets/b-plan.png)
 
-## 用自然语言或快捷指令回复
+## [G-Plan · Genie Plan](skills/g-plan/SKILL.md)
+
+提供任务或已确认的计划。G-Plan 会列出目标、允许的操作、资源限制、验收方法和停止条件。你可以只要求起草执行约定，也可以明确要求立即执行。如果无法监测硬性限制，智能体应在开始前说明。网络和费用的强制限制需要运行环境提供支持。
+
+> 使用 $g-plan，只把 guide.md 的标题改为“快速入门”。仅限本地操作，最多修改一次，并检查正文是否与原文完全一致。如果无法确定要修改哪个标题，请停止。
+
+## L-Plan 和 B-Plan · 自然语言与快捷指令
 
 - `1B 3C` — 第 1 题选 B，第 3 题选 C。对于跳过的前置问题，只接受已展示且仍然适用的建议。后续问题保持开放。
 - `2D …` — 为第 2 题提出自己的方案。
@@ -51,4 +58,4 @@
 
 **手动安装** · 将所需的技能文件夹完整复制到智能体的技能目录中，按需重新加载，然后试用上面的提示词。每个文件夹都包含 Markdown 指令和智能体元数据。
 
-[skills/l-plan](skills/l-plan/)　·　[skills/b-plan](skills/b-plan/)　·　[MIT License](LICENSE)
+[skills/l-plan](skills/l-plan/)　·　[skills/b-plan](skills/b-plan/)　·　[skills/g-plan](skills/g-plan/)　·　[MIT License](LICENSE)

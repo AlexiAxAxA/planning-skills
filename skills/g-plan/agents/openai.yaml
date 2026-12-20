@@ -1,0 +1,6 @@
+interface:
+  display_name: "G-Plan — Genie Plan"
+  short_description: "Set scope, limits and checks for a task"
+  default_prompt: "Use $g-plan to turn my task into an execution contract and show me the checks before starting."
+policy:
+  allow_implicit_invocation: false

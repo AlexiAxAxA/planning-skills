@@ -1,26 +1,26 @@
 [简体中文](README.zh-CN.md)　·　[English](README.md)　·　[Русский](README.ru.md)
 
-# L-Plan & B-Plan
+# L-Plan · B-Plan · G-Plan
 
-Use **L-Plan** to decide how a feature should work. Use **B-Plan** to work out how to reach a goal and check your progress.
+Use **L-Plan** to decide how a feature should work. Use **B-Plan** to work out how to reach a goal and check your progress. Use **G-Plan** to specify exactly what the agent may change and how to verify it.
 
 ## Copy this into your agent
 
 ```text
-Install both skills from https://github.com/AlexiAxAxA/planning-skills
-Use the default branch and the folders skills/l-plan and skills/b-plan.
+Install the skills listed below from https://github.com/AlexiAxAxA/planning-skills
+Default branch folders: skills/l-plan, skills/b-plan, skills/g-plan.
 Use your supported skill installer or personal skills directory.
-Ask before replacing existing copies. Verify both installations and report any reload needed.
-Then explain in English when to use each skill, show one starter prompt for each,
-and demonstrate how to reply with 1B, + and 2?. If installation is unavailable,
-tell me what is missing and show the manual steps for this agent.
+Ask before replacing existing copies. Verify each installation and report any reload needed.
+Explain each installed skill in English and give one starter prompt per skill.
+For L-Plan or B-Plan, demonstrate 1B, + and 2?. For G-Plan, show a contract and a stop condition.
+If installation is unavailable, explain what is missing and give manual steps for this agent.
 ```
 
 To install just one skill, keep only its folder in the prompt. The agent needs access to GitHub and permission to install skills.
 
 [![L-Plan & B-Plan](assets/preview.gif)](https://github.com/AlexiAxAxA/planning-skills/raw/refs/heads/main/assets/planning-skills.mp4)
 
-[▶ Watch the walkthrough · MP4 · 30 s](assets/planning-skills.mp4?raw=true)　·　[PNG](assets/cover.png)　·　[MIT](LICENSE)
+[▶ L-Plan & B-Plan · Watch the walkthrough · MP4 · 30 s](assets/planning-skills.mp4?raw=true)　·　[PNG](assets/cover.png)　·　[MIT](LICENSE)
 
 ## [L-Plan](skills/l-plan/SKILL.md)
 
@@ -38,7 +38,13 @@ Start with a goal for an article, study or product. The agent maps the steps, id
 
 ![B-Plan](assets/b-plan.png)
 
-## Reply in plain language or use shortcuts
+## [G-Plan · Genie Plan](skills/g-plan/SKILL.md)
+
+Give G-Plan a task or an agreed plan. It spells out the intended outcome, allowed actions, resource limits, checks and reasons to stop. Ask for a contract alone or explicitly request execution. If a hard limit cannot be tracked, the agent should flag it before proceeding. Enforcing network and spending limits requires controls in the host environment.
+
+> Use $g-plan to update only the title in guide.md to “Quick start”. Work locally, make at most one edit and verify that the body is identical. Stop if the title is ambiguous.
+
+## L-Plan & B-Plan · Reply in plain language or use shortcuts
 
 - `1B 3C` — Choose B for 1 and C for 3. A skipped earlier item uses its displayed recommendation if still valid and compatible. Later items stay open.
 - `2D …` — Describe your own option for item 2.
@@ -52,4 +58,4 @@ Start with a goal for an article, study or product. The agent maps the steps, id
 
 **Manual installation** · Copy each complete skill folder into your agent’s skills directory, reload if required and try a prompt above. Both skills use Markdown instructions and optional agent metadata.
 
-[skills/l-plan](skills/l-plan/)　·　[skills/b-plan](skills/b-plan/)　·　[MIT License](LICENSE)
+[skills/l-plan](skills/l-plan/)　·　[skills/b-plan](skills/b-plan/)　·　[skills/g-plan](skills/g-plan/)　·　[MIT License](LICENSE)
