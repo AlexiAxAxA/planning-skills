@@ -1,0 +1,4 @@
+interface:
+  display_name: "B Plan — Breakthrough"
+  short_description: "Goal, thread, obstacles, and verifiable solutions"
+  default_prompt: "Use $b-plan to define the goal, show the thread, and propose ways to overcome each obstacle."

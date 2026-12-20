@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380">
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8" fill="#40786e"/></marker>
+  </defs>
+  <rect width="1200" height="380" rx="26" fill="#edf6f1"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="40" y="52" font-size="14" font-weight="700" letter-spacing="2" fill="#42786a">L-PLAN / DECISION TREE</text>
+    <text x="40" y="87" font-size="27" font-weight="700" fill="#16382f">Agree on the changes, one meaningful choice at a time.</text>
+    <g stroke="#40786e" fill="none" stroke-width="2.5" marker-end="url(#arrow)">
+      <path d="M233 206H283V145H323"/>
+      <path d="M233 206H283V265H323"/>
+      <path d="M515 145H574V206H619"/>
+      <path d="M515 265H574V206H619" stroke-dasharray="5 6"/>
+      <path d="M810 206H881"/>
+    </g>
+    <g stroke="#abcac0" fill="#fff">
+      <rect x="40" y="164" width="193" height="84" rx="13"/>
+      <rect x="323" y="104" width="192" height="82" rx="13" fill="#cfeade" stroke="#70b49c"/>
+      <rect x="323" y="225" width="192" height="82" rx="13"/>
+      <rect x="619" y="164" width="191" height="84" rx="13"/>
+      <rect x="881" y="164" width="280" height="84" rx="13" fill="#225c4d" stroke="#225c4d"/>
+    </g>
+    <g font-size="18" font-weight="700" fill="#16382f">
+      <text x="60" y="199">Key decision</text>
+      <text x="343" y="139">A · Recommended</text>
+      <text x="343" y="260">B · Alternative</text>
+      <text x="639" y="199">Review branches</text>
+      <text x="901" y="199" fill="#fff">Agreed plan</text>
+    </g>
+    <g font-size="15" fill="#4a7266">
+      <text x="60" y="222">Project context</text>
+      <text x="343" y="162">Project-specific rationale</text>
+      <text x="343" y="283">Different trade-off</text>
+      <text x="639" y="222">Recheck dependencies</text>
+      <text x="901" y="222" fill="#d2ebdf">Explicit start → implementation</text>
+    </g>
+    <path d="M715 249V332H419V308" fill="none" stroke="#7ea69a" stroke-dasharray="5 5" stroke-width="2"/>
+    <text x="738" y="338" font-size="14" fill="#42786a">Reopen affected choices as needed</text>
+  </g>
+</svg>

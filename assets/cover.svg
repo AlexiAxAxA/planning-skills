@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="450" viewBox="0 0 1200 450">
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101c2b"/><stop offset="1" stop-color="#23384a"/></linearGradient>
+    <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#fff" stroke-opacity=".055"/></pattern>
+    <linearGradient id="route" x2="1" y2="1"><stop stop-color="#54d6bd"/><stop offset="1" stop-color="#bef5a0"/></linearGradient>
+  </defs>
+  <rect width="1200" height="450" rx="28" fill="url(#bg)"/>
+  <rect width="1200" height="450" rx="28" fill="url(#grid)"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="66" y="106" fill="#a5becb" font-size="20" letter-spacing="3">OPEN AGENT SKILLS</text>
+    <text x="66" y="191" fill="#f3f5ef" font-size="76" font-weight="700">L-Plan</text>
+    <text x="66" y="275" fill="#f3f5ef" font-size="76" font-weight="700">&amp; B-Plan</text>
+    <text x="70" y="340" fill="#b9c9d2" font-size="24">Two methods for interactive</text>
+    <text x="70" y="372" fill="#b9c9d2" font-size="24">planning with AI agents.</text>
+    <rect x="637" y="58" width="497" height="154" rx="17" fill="#172a3a" stroke="#496070"/>
+    <rect x="637" y="237" width="497" height="154" rx="17" fill="#172a3a" stroke="#496070"/>
+    <text x="665" y="93" fill="#b4eebc" font-size="16" letter-spacing="2">L-PLAN</text>
+    <text x="665" y="273" fill="#ffcc8e" font-size="16" letter-spacing="2">B-PLAN</text>
+    <g fill="none" stroke-width="2.5">
+      <path d="M715 146H790Q806 146 806 130V119H875M790 146Q806 146 806 162V176H875" stroke="#628795"/>
+      <path d="M902 119H956Q972 119 972 135V146H1059" stroke="#78e0c5"/>
+      <path d="M902 176H956Q972 176 972 160V146H1059" stroke="#496070" stroke-dasharray="5 6"/>
+      <path d="M715 332H798Q814 332 814 316V300H850Q866 300 866 316V332H950Q966 332 966 316V300H1002Q1018 300 1018 316V332H1059" stroke="#ffcc8e"/>
+    </g>
+    <g fill="#203d4d" stroke="#83a6b0" stroke-width="2">
+      <circle cx="715" cy="146" r="13"/><circle cx="889" cy="176" r="13"/><circle cx="715" cy="332" r="13"/>
+    </g>
+    <g fill="url(#route)"><circle cx="889" cy="119" r="13"/><circle cx="1059" cy="146" r="15"/></g>
+    <g fill="#ffcc8e"><circle cx="832" cy="300" r="10"/><circle cx="984" cy="300" r="10"/><circle cx="1059" cy="332" r="15"/></g>
+    <g fill="#b9c9d2" font-size="13" text-anchor="middle">
+       <text x="715" y="190">Decision</text><text x="1059" y="190">Agreement</text>
+       <text x="715" y="366">Goal</text><text x="1059" y="366">Result</text>
+    </g>
+  </g>
+</svg>

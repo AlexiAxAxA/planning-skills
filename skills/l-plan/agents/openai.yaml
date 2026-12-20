@@ -1,0 +1,5 @@
+interface:
+  display_name: "L-Plan"
+  short_description: "Plan project changes through a decision tree"
+policy:
+  allow_implicit_invocation: false
