@@ -1,14 +1,14 @@
 [简体中文](README.zh-CN.md)　·　[English](README.md)　·　[Русский](README.ru.md)
 
-# L-Plan · B-Plan · G-Plan
+# T-Plan · L-Plan · B-Plan · G-Plan
 
-Use **L-Plan** to decide how a feature should work. Use **B-Plan** to work out how to reach a goal and check your progress. Use **G-Plan** to specify exactly what the agent may change and how to verify it.
+Use **T-Plan** to explore possible directions before choosing one. Use **L-Plan** to decide how a feature should work. Use **B-Plan** to work out how to reach a goal and check your progress. Use **G-Plan** to specify exactly what the agent may change and how to verify it.
 
 ## Copy this into your agent
 
 ```text
 Install the skills listed below from https://github.com/AlexiAxAxA/planning-skills
-Default branch folders: skills/l-plan, skills/b-plan, skills/g-plan.
+Default branch folders: skills/t-plan, skills/l-plan, skills/b-plan, skills/g-plan.
 Use your supported skill installer or personal skills directory.
 Ask before replacing existing copies. Verify each installation and report any reload needed.
 Explain each installed skill in English and give one starter prompt per skill.
@@ -21,6 +21,12 @@ To install just one skill, keep only its folder in the prompt. The agent needs a
 [![L-Plan & B-Plan](assets/preview.gif)](https://github.com/AlexiAxAxA/planning-skills/raw/refs/heads/main/assets/planning-skills.mp4)
 
 [▶ L-Plan & B-Plan · Watch the walkthrough · MP4 · 30 s](assets/planning-skills.mp4?raw=true)　·　[PNG](assets/cover.png)　·　[MIT](LICENSE)
+
+## [T-Plan · Tree Plan](skills/t-plan/SKILL.md)
+
+Start with a topic. The agent maps directions and variants, from practical to speculative. Each variant includes a possible outcome, a limitation and an example. Open a branch with `2`, ask for an explanation with `2?` or combine branches with `2+3`. Use `favorite 2` to bookmark an idea in the chat and `tree` to see the full map.
+
+> Use $t-plan to explore how a flashcard app could evolve. Include ideas for teachers and independent learners.
 
 ## [L-Plan](skills/l-plan/SKILL.md)
 
@@ -58,4 +64,4 @@ Give G-Plan a task or an agreed plan. It spells out the intended outcome, allowe
 
 **Manual installation** · Copy each complete skill folder into your agent’s skills directory, reload if required and try a prompt above. Both skills use Markdown instructions and optional agent metadata.
 
-[skills/l-plan](skills/l-plan/)　·　[skills/b-plan](skills/b-plan/)　·　[skills/g-plan](skills/g-plan/)　·　[MIT License](LICENSE)
+[skills/t-plan](skills/t-plan/)　·　[skills/l-plan](skills/l-plan/)　·　[skills/b-plan](skills/b-plan/)　·　[skills/g-plan](skills/g-plan/)　·　[MIT License](LICENSE)

@@ -1,14 +1,14 @@
 [简体中文](README.zh-CN.md)　·　[English](README.md)　·　[Русский](README.ru.md)
 
-# L-Plan · B-Plan · G-Plan
+# T-Plan · L-Plan · B-Plan · G-Plan
 
-用 **L-Plan** 决定一项功能应该如何运行。用 **B-Plan** 规划实现目标的步骤，并确定如何验证结果。 用 **G-Plan** 明确智能体的操作范围和验收标准。
+用 **T-Plan** 在做选择前了解有哪些发展方向。用 **L-Plan** 决定一项功能应该如何运行。用 **B-Plan** 规划实现目标的步骤，并确定如何验证结果。 用 **G-Plan** 明确智能体的操作范围和验收标准。
 
 ## 将以下内容复制到智能体的对话框中
 
 ```text
 请从 https://github.com/AlexiAxAxA/planning-skills 安装下列技能。
-默认分支中的文件夹为 skills/l-plan、skills/b-plan、skills/g-plan。
+默认分支中的文件夹为 skills/t-plan、skills/l-plan、skills/b-plan、skills/g-plan。
 使用你支持的技能安装工具或当前用户的技能目录。覆盖已有版本前请先征求我的同意。
 逐一检查安装结果，并说明是否需要重新加载。
 用简体中文介绍每个已安装技能的适用场景，各给出一个提示词。
@@ -21,6 +21,12 @@
 [![L-Plan & B-Plan](assets/preview.gif)](https://github.com/AlexiAxAxA/planning-skills/raw/refs/heads/main/assets/planning-skills.mp4)
 
 [▶ L-Plan & B-Plan · 观看英文演示 · MP4 · 30 s](assets/planning-skills.mp4?raw=true)　·　[PNG](assets/cover.png)　·　[MIT](LICENSE)
+
+## [T-Plan · Tree Plan](skills/t-plan/SKILL.md)
+
+给出一个主题，智能体会用两层树状图展示各个方向及其方案，涵盖可立即实施的想法和探索性的设想。每个方案都附有预期效果、主要限制和示例。输入 `2` 展开分支，输入 `2?` 查看解释，输入 `2+3` 探索两个方向的组合。用 `收藏 2` 在当前对话中标记想法，用 `树` 查看完整树状图。
+
+> 使用 $t-plan 探索学习卡片应用的发展方向，同时考虑教师和自学者的需求。
 
 ## [L-Plan](skills/l-plan/SKILL.md)
 
@@ -58,4 +64,4 @@
 
 **手动安装** · 将所需的技能文件夹完整复制到智能体的技能目录中，按需重新加载，然后试用上面的提示词。每个文件夹都包含 Markdown 指令和智能体元数据。
 
-[skills/l-plan](skills/l-plan/)　·　[skills/b-plan](skills/b-plan/)　·　[skills/g-plan](skills/g-plan/)　·　[MIT License](LICENSE)
+[skills/t-plan](skills/t-plan/)　·　[skills/l-plan](skills/l-plan/)　·　[skills/b-plan](skills/b-plan/)　·　[skills/g-plan](skills/g-plan/)　·　[MIT License](LICENSE)

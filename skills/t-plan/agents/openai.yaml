@@ -1,0 +1,4 @@
+interface:
+  display_name: "T-Plan — Tree Plan"
+  short_description: "Explore possible directions in a two-level tree"
+  default_prompt: "Use $t-plan to map possible directions for my project and show which ones could work together."
