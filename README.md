@@ -24,7 +24,7 @@ To install just one skill, keep only its folder in the prompt. The agent needs a
 
 ## [T-Plan · Tree Plan](skills/t-plan/SKILL.md)
 
-Start with a topic. The agent maps directions and variants, from practical to speculative. Each variant includes a possible outcome, a limitation and an example. Open a branch with `2`, ask for an explanation with `2?` or combine branches with `2+3`. Use `favorite 2` to bookmark an idea in the chat and `tree` to see the full map.
+T-Plan shows one level at a time without category headings. Each line gives one concrete idea and a short explanation. 🟢 means feasible now, 🟡 needs resources or research, and 🔴 is hypothetical. ⭐ marks recommendations. Enter `2` to see options 2.1, 2.2 and so on, `2?` for a brief explanation or `2??` for a detailed analysis. Use `2+3` to combine ideas, `favorite 2` to bookmark one and `tree` to see the full map.
 
 > Use $t-plan to explore how a flashcard app could evolve. Include ideas for teachers and independent learners.
 
